@@ -1,0 +1,271 @@
+/* =============================================
+   VOB Popup - Gravity Forms + Smart Fields
+   Form ID: 11
+   Paste into Elementor Custom CSS or theme CSS
+   ============================================= */
+
+/* 2-column grid for fields */
+#gform_wrapper_11 .gform_fields {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 1rem 1.5rem;
+    background: transparent;
+}
+
+/* Full-width fields, including Smart Consent */
+#gform_wrapper_11 .gfield--width-full,
+#gform_wrapper_11 .gfield--type-consent,
+#gform_wrapper_11 .gfield--type-gfsf_consent,
+#gform_wrapper_11 .gfield--type-checkbox,
+#gform_wrapper_11 .gfield--type-html,
+#gform_wrapper_11 .gform_footer {
+    grid-column: 1 / -1;
+}
+
+/* Half-width fields */
+#gform_wrapper_11 .gfield--width-half {
+    grid-column: span 1;
+}
+
+/* Hide standard and Smart Consent title/legend */
+#gform_wrapper_11 .gfield--type-consent .gfield_label,
+#gform_wrapper_11 .gfield--type-consent legend.gfield_label,
+#gform_wrapper_11 .gfield--type-consent .gfield_label_before_complex,
+#gform_wrapper_11 .gfield--type-gfsf_consent > .gfield_label,
+#gform_wrapper_11 .gfield--type-gfsf_consent > legend.gfield_label,
+#gform_wrapper_11 .gfield--type-gfsf_consent > .gfield_label_before_complex {
+    display: none;
+}
+
+/* Standard and Smart Consent: checkbox and text inline */
+#gform_wrapper_11 .ginput_container_consent,
+#gform_wrapper_11 .gfsf-consent-control {
+    display: flex;
+    align-items: flex-start;
+    gap: 8px;
+}
+
+#gform_wrapper_11 .ginput_container_consent input[type="checkbox"],
+#gform_wrapper_11 .gfsf-consent-input {
+    margin: 3px 0 0;
+    flex-shrink: 0;
+    width: 14px;
+    height: 14px;
+}
+
+/* Consent label text */
+#gform_wrapper_11 .ginput_container_consent .gfield_consent_label,
+#gform_wrapper_11 .gfsf-consent-label {
+    display: inline !important;
+    font-size: 11px !important;
+    color: #333 !important;
+    font-weight: normal !important;
+    line-height: 1.2;
+    margin: 0;
+    font-family: "itc-avant-garde-gothic-pro", Sans-serif;
+    letter-spacing: -0.1px;
+}
+
+/* Optional left icon on Smart Consent */
+#gform_wrapper_11 .gfsf-consent-control .gfsf-control__icon {
+    flex: 0 0 20px;
+    margin-top: 0;
+}
+
+#gform_wrapper_11 .gfsf-consent-control .gfsf-control__icon svg {
+    width: 16px;
+    height: 16px;
+}
+
+/* Override bold from theme */
+#gform_wrapper_11 .gfield--type-consent *,
+#gform_wrapper_11 .gfield--type-gfsf_consent * {
+    font-weight: normal !important;
+    font-size: 12px !important;
+}
+
+/* Hide Checkbox title */
+#gform_wrapper_11 .gfield--type-checkbox .gfield_label,
+#gform_wrapper_11 .gfield--type-checkbox legend.gfield_label {
+    display: none;
+}
+
+/* Checkbox layout */
+#gform_wrapper_11 .gfield--type-checkbox .gfield_checkbox,
+#gform_wrapper_11 .gfield--type-checkbox .gchoice {
+    display: flex;
+    align-items: flex-start;
+    gap: 8px;
+}
+
+#gform_wrapper_11 .gfield--type-checkbox input[type="checkbox"] {
+    margin-top: 3px;
+    flex-shrink: 0;
+    width: 14px;
+    height: 14px;
+}
+
+#gform_wrapper_11 .gfield--type-checkbox .gfield-choice-input + label {
+    display: inline !important;
+    font-size: 11px !important;
+    color: #333 !important;
+    font-weight: normal !important;
+    line-height: 1.2;
+    margin: 0;
+    font-family: "itc-avant-garde-gothic-pro", Sans-serif;
+    letter-spacing: -0.1px;
+}
+
+#gform_wrapper_11 .gfield--type-checkbox * {
+    font-weight: normal !important;
+    font-size: 12px !important;
+}
+
+/* Remove fieldset border/background */
+#gform_wrapper_11 fieldset.gfield {
+    border: none;
+    padding: 0;
+    margin: 0;
+    background: transparent;
+}
+
+/* Hide form heading inside popup */
+#gform_wrapper_11 .gform_heading {
+    display: none;
+}
+
+/* Normal inputs + Smart Phone/DOB inputs */
+#gform_wrapper_11 input[type="text"],
+#gform_wrapper_11 input[type="email"],
+#gform_wrapper_11 input[type="tel"],
+#gform_wrapper_11 select,
+#gform_wrapper_11 .gfsf-input {
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    padding: 10px 12px;
+    font-size: 14px;
+    width: 100%;
+    min-height: 42px;
+    box-sizing: border-box;
+    background: #fff;
+    font-family: "itc-avant-garde-gothic-pro", Sans-serif;
+    font-weight: 300;
+}
+
+/* Smart Phone combined country selector + number input */
+#gform_wrapper_11 .gfsf-phone-control {
+    display: flex;
+    align-items: stretch;
+    width: 100%;
+}
+
+#gform_wrapper_11 .gfsf-phone-control .gfsf-country-button {
+    min-width: 96px;
+    min-height: 42px;
+    padding: 0 10px;
+    border: 1px solid #ccc;
+    border-right: 0;
+    border-radius: 4px 0 0 4px;
+    background: #f7f7f7;
+    font-family: "itc-avant-garde-gothic-pro", Sans-serif;
+}
+
+#gform_wrapper_11 .gfsf-phone-control .gfsf-phone-input {
+    border-left: 1px solid #ccc;
+    border-radius: 0 4px 4px 0;
+}
+
+/* Smart DOB input + calendar button */
+#gform_wrapper_11 .gfsf-dob-control {
+    position: relative;
+    width: 100%;
+}
+
+#gform_wrapper_11 .gfsf-dob-control .gfsf-dob-input {
+    padding-right: 48px;
+}
+
+#gform_wrapper_11 .gfsf-calendar-trigger {
+    right: 4px;
+    width: 38px;
+    height: 36px;
+    color: #1687c9;
+}
+
+/* Optional left icons on Smart Phone and DOB */
+#gform_wrapper_11 .gfsf-control > .gfsf-control__icon {
+    flex: 0 0 36px;
+}
+
+#gform_wrapper_11 .gfsf-control > .gfsf-control__icon svg {
+    width: 18px;
+    height: 18px;
+}
+
+/* Keep Smart dropdowns/date picker above Elementor popup layers */
+.gfsf-country-dropdown,
+.gfsf-datepicker--portal {
+    z-index: 2147483647 !important;
+}
+
+/* Label styling */
+#gform_wrapper_11 .gfield_label {
+    font-size: 14px;
+    font-weight: 300 !important;
+    margin-bottom: 4px;
+    display: block;
+    color: #333;
+    font-family: "itc-avant-garde-gothic-pro", Sans-serif;
+}
+
+/* Hide required text */
+#gform_wrapper_11 .gfield_required {
+    display: none;
+}
+
+/* Submit button */
+#gform_wrapper_11 .gform_footer {
+    grid-column: 1 / -1;
+    margin-top: 0.5rem;
+}
+
+#gform_wrapper_11 .gform_button {
+    width: 100%;
+    background-color: #f5a623;
+    color: #fff;
+    border: none;
+    border-radius: 6px;
+    padding: 14px;
+    font-size: 15px;
+    font-family: "itc-avant-garde-gothic-pro", Sans-serif;
+    font-weight: 600;
+    cursor: pointer;
+}
+
+#gform_wrapper_11 .gform_button:hover {
+    background-color: #e09510;
+}
+
+/* T&C text */
+#gform_wrapper_11 .gfield--type-html p {
+    text-align: center;
+    font-size: 12px;
+    color: #555;
+    font-family: "itc-avant-garde-gothic-pro", Sans-serif;
+    font-weight: 400;
+}
+
+/* Mobile: stack to one column */
+@media (max-width: 600px) {
+    #gform_wrapper_11 .gform_fields {
+        grid-template-columns: 1fr;
+    }
+
+    #gform_wrapper_11 .gfield--width-half {
+        grid-column: 1 / -1;
+    }
+
+    #gform_wrapper_11 .gfsf-phone-control .gfsf-country-button {
+        min-width: 88px;
+    }
+}
